@@ -12,7 +12,7 @@ C++17 TCP socket programming tutorials, multi-user chat system (`select()` serve
 - `frame_server.cpp` / `frame_client.cpp` — Length-prefixed (`uint32_t` network byte order) message framing (port `5001`).
 - `thread_server.cpp` — Multi-client `std::thread` echo server with `std::mutex` and `std::atomic` (port `5000`).
 - `chat_server.cpp` / `chat_client.cpp` — Multi-user chat server (`select()`, up to 60 clients, `userN` defaults, `/nick`, `/who`, `/quit`, join/leave notices, partial/merged line buffering) and two-thread client (port `6000`).
-- `crash_test.py` — Oversized HTTP request payload test against `web_server`.
+- `crash_test.cpp` — Oversized HTTP request payload test against `web_server`.
 
 ## Build & Run (Linux / `g++`)
 ```bash
