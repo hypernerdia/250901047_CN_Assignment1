@@ -1,0 +1,16 @@
+*.o
+*.out
+*.exe
+hello
+daytime_server
+daytime_client
+daytime_server2
+daytime_client2
+echo_server
+echo_client
+web_server
+frame_server
+frame_client
+thread_server
+chat_server
+chat_client
